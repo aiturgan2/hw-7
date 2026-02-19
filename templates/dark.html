@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿{% load static %}
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -8,27 +9,27 @@
     <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
     <!-- Template CSS Files -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/component.css" rel="stylesheet">
-    <link href="css/circle.css" rel="stylesheet">
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
+    <link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet">
+    <link href="{% static 'css/component.css' %}" rel="stylesheet">
+    <link href="{% static 'css/circle.css' %}" rel="stylesheet">
+    <link href="{% static 'css/font-awesome.min.css' %}" rel="stylesheet">
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
     <!-- CSS Skin File -->
-    <link href="css/skins/yellow.css" rel="stylesheet">
+    <link href="{% static 'css/skins/yellow.css' %}" rel="stylesheet">
     <!-- Live Style Switcher - demo only -->
-    <link rel="alternate stylesheet" type="text/css" title="blue" href="css/skins/blue.css">
-    <link rel="alternate stylesheet" type="text/css" title="green" href="css/skins/green.css">
-    <link rel="alternate stylesheet" type="text/css" title="yellow" href="css/skins/yellow.css">
-    <link rel="alternate stylesheet" type="text/css" title="blueviolet" href="css/skins/blueviolet.css">
-    <link rel="alternate stylesheet" type="text/css" title="goldenrod" href="css/skins/goldenrod.css">
-    <link rel="alternate stylesheet" type="text/css" title="magenta" href="css/skins/magenta.css">
-    <link rel="alternate stylesheet" type="text/css" title="orange" href="css/skins/orange.css">
-    <link rel="alternate stylesheet" type="text/css" title="purple" href="css/skins/purple.css">
-    <link rel="alternate stylesheet" type="text/css" title="red" href="css/skins/red.css">
-    <link rel="alternate stylesheet" type="text/css" title="yellowgreen" href="css/skins/yellowgreen.css">
-    <link rel="stylesheet" type="text/css" href="css/styleswitcher.css">
+    <link rel="alternate stylesheet" type="text/css" title="blue" href="{% static 'css/skins/blue.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="green" href="{% static 'css/skins/green.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="yellow" href="{% static 'css/skins/yellow.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="blueviolet" href="{% static 'css/skins/blueviolet.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="goldenrod" href="{% static 'css/skins/goldenrod.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="magenta" href="{% static 'css/skins/magenta.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="orange" href="{% static 'css/skins/orange.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="purple" href="{% static 'css/skins/purple.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="red" href="{% static 'css/skins/red.css' %}">
+    <link rel="alternate stylesheet" type="text/css" title="yellowgreen" href="{% static 'css/skins/yellowgreen.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/styleswitcher.css' %}">
     <!-- Modernizr JS File -->
-    <script src="js/modernizr.min.js"></script>
+    <script src="{% static 'js/modernizr.min.js' %}"></script>
   </head>
   <body class="dark home-page">
     <!-- Live Style Switcher Starts - demo only -->
@@ -38,52 +39,52 @@
         <ul>
           <li>
             <a href="#" onclick="setActiveStyleSheet('purple');" title="purple" class="color">
-              <img src="img/styleswitcher/purple.png" alt="purple">
+              <img src="{% static 'img/styleswitcher/purple.png' %}" alt="purple">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('red');" title="red" class="color">
-              <img src="img/styleswitcher/red.png" alt="red">
+              <img src="{% static 'img/styleswitcher/red.png' %}" alt="red">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('blueviolet');" title="blueviolet" class="color">
-              <img src="img/styleswitcher/blueviolet.png" alt="blueviolet">
+              <img src="{% static 'img/styleswitcher/blueviolet.png' %}" alt="blueviolet">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('blue');" title="blue" class="color">
-              <img src="img/styleswitcher/blue.png" alt="blue">
+              <img src="{% static 'img/styleswitcher/blue.png' %}" alt="blue">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('goldenrod');" title="goldenrod" class="color">
-              <img src="img/styleswitcher/goldenrod.png" alt="goldenrod">
+              <img src="{% static 'img/styleswitcher/goldenrod.png' %}" alt="goldenrod">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('magenta');" title="magenta" class="color">
-              <img src="img/styleswitcher/magenta.png" alt="magenta">
+              <img src="{% static 'img/styleswitcher/magenta.png' %}" alt="magenta">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('yellowgreen');" title="yellowgreen" class="color">
-              <img src="img/styleswitcher/yellowgreen.png" alt="yellowgreen">
+              <img src="{% static 'img/styleswitcher/yellowgreen.png' %}" alt="yellowgreen">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('orange');" title="orange" class="color">
-              <img src="img/styleswitcher/orange.png" alt="orange">
+              <img src="{% static 'img/styleswitcher/orange.png' %}" alt="orange">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('green');" title="green" class="color">
-              <img src="img/styleswitcher/green.png" alt="green">
+              <img src="{% static 'img/styleswitcher/green.png' %}" alt="green">
             </a>
           </li>
           <li>
             <a href="#" onclick="setActiveStyleSheet('yellow');" title="yellow" class="color">
-              <img src="img/styleswitcher/yellow.png" alt="yellow">
+              <img src="{% static 'img/styleswitcher/yellow.png' %}" alt="yellow">
             </a>
           </li>
         </ul>
@@ -131,87 +132,8 @@
       <div class="line"></div>
     </div>
     <!-- PRELOADER ENDS -->
-    <!-- Header Starts -->
-    <header class="header" id="navbar-collapse-toggle">
-      <!-- Fixed Navigation Starts -->
-      <ul id="desktop-nav" class="icon-menu d-none d-lg-block">
-        <li class="icon-box desktop-nav-element active">
-          <i class="fa fa-home"></i>
-          <div>
-            <h2>Home</h2>
-          </div>
-        </li>
-        <li class="icon-box desktop-nav-element">
-          <i class="fa fa-user"></i>
-          <div>
-            <h2>About</h2>
-          </div>
-        </li>
-        <li class="icon-box desktop-nav-element">
-          <i class="fa fa-briefcase"></i>
-          <div>
-            <h2>Portfolio</h2>
-          </div>
-        </li>
-        <li class="icon-box desktop-nav-element">
-          <i class="fa fa-envelope-open"></i>
-          <div>
-            <h2>Contact</h2>
-          </div>
-        </li>
-        <li class="icon-box desktop-nav-element">
-          <i class="fa fa-comments"></i>
-          <div>
-            <h2>Blog</h2>
-          </div>
-        </li>
-      </ul>
-      <!-- Fixed Navigation Ends -->
-      <!-- Mobile Menu Starts -->
-      <nav class="d-block d-lg-none">
-        <div class="inputmobile" id="inputmobile">
-          <div id="trigger-mobile" class="trigger-mobile">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-          <ul class="list-unstyled" id="mobile-nav">
-            <li class="mobile-nav-element home-link active">
-              <div>
-                <i class="fa fa-home"></i>
-                <span>Home</span>
-              </div>
-            </li>
-            <li class="mobile-nav-element">
-              <div>
-                <i class="fa fa-user"></i>
-                <span>About</span>
-              </div>
-            </li>
-            <li class="mobile-nav-element">
-              <div>
-                <i class="fa fa-folder-open"></i>
-                <span>Portfolio</span>
-              </div>
-            </li>
-            <li class="mobile-nav-element">
-              <div>
-                <i class="fa fa-envelope-open"></i>
-                <span>Contact</span>
-              </div>
-            </li>
-            <li class="mobile-nav-element">
-              <div>
-                <i class="fa fa-comments"></i>
-                <span>Blog</span>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </nav>
-      <!-- Mobile Menu Ends -->
-    </header>
-    <!-- Header Ends -->
+    {% include 'include/header.html' %}
+
     <!-- Main Content Starts -->
     <div class="pages">
       <!-- Home Starts -->
@@ -219,15 +141,23 @@
         <div class="home">
           <div class="container-fluid main-container container-home p-0">
             <div class="color-block d-none d-lg-block"></div>
-            <div class="row home-details-container align-items-center">
-			  <img class="col-lg-4 position-fixed d-none d-lg-block" src="img/dark.jpg" alt="">
+              <div class="row home-details-container align-items-center">
+              {% if my_base_info and my_base_info.image %}
+              <img class="col-lg-4 position-fixed d-none d-lg-block" src="{{ my_base_info.image.url }}" alt="">
+              {% else %}
+              <img class="col-lg-4 position-fixed d-none d-lg-block" src="{% static 'img/dark.jpg' %}" alt="">
+              {% endif %}
               <div class="col-12 col-lg-8 offset-lg-4 home-details text-left text-sm-center text-lg-left">
                 <div>
-                  <img src="img/img-mobile.jpg" class="img-fluid main-img-mobile d-none d-sm-block d-lg-none" alt="my picture">
-                  <h1 class="text-uppercase poppins-font">I'm steve milner. <span>web designer</span>
+                  {% if my_base_info and my_base_info.image %}
+                  <img src="{{ my_base_info.image.url }}" class="img-fluid main-img-mobile d-none d-sm-block d-lg-none" alt="my picture">
+                  {% else %}
+                  <img src="{% static 'img/img-mobile.jpg' %}" class="img-fluid main-img-mobile d-none d-sm-block d-lg-none" alt="my picture">
+                  {% endif %}
+                  <h1 class="text-uppercase poppins-font">I'm {{ my_base_info.first_name }} {{ my_base_info.last_name }}. <span>{{ my_base_info.profession }}</span>
                   </h1>
-                  <p class="open-sans-font">I'm a Tunisian based web designer & front‑end developer focused on crafting clean & user‑friendly experiences, I am passionate about building excellent software that improves the lives of those around me.</p>
-                  <a id="link-about" class="button">
+                  <p class="open-sans-font">{{ my_base_info.descriptions }}</p>
+                    <a id="link-about" class="button" href="#about">
                     <span class="button-text">more about me</span>
                     <span class="button-icon fa fa-arrow-right"></span>
                   </a>
@@ -259,29 +189,33 @@
                       <h3 class="text-uppercase custom-title mb-0 ft-wt-600">personal infos</h3>
                     </div>
                     <div class="col-12 d-block d-sm-none">
-                      <img src="img/img-mobile.jpg" class="img-fluid main-img-mobile" alt="my picture">
+                        {% if my_base_info and my_base_info.image %}
+                        <img src="{{ my_base_info.image.url }}" class="img-fluid main-img-mobile" alt="my picture">
+                        {% else %}
+                        <img src="{% static 'img/img-mobile.jpg' %}" class="img-fluid main-img-mobile" alt="my picture">
+                        {% endif %}
                     </div>
                     <div class="col-6">
                       <ul class="about-list list-unstyled open-sans-font">
                         <li>
                           <span class="title">first name :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Steve</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.first_name }}</span>
                         </li>
                         <li>
                           <span class="title">last name :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Milner</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.last_name }}</span>
                         </li>
                         <li>
                           <span class="title">Age :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">27 Years</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.age }} Years</span>
                         </li>
                         <li>
                           <span class="title">Nationality :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Tunisian</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.work }}</span>
                         </li>
                         <li>
                           <span class="title">Freelance :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Available</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.hobby }}</span>
                         </li>
                       </ul>
                     </div>
@@ -289,23 +223,23 @@
                       <ul class="about-list list-unstyled open-sans-font">
                         <li>
                           <span class="title">Address :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Tunis</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.work }}</span>
                         </li>
                         <li>
                           <span class="title">phone :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">+21621184010</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.phone_number }}</span>
                         </li>
                         <li>
                           <span class="title">Email :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">you@mail.com</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.email }}</span>
                         </li>
                         <li>
                           <span class="title">Skype :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">steve.milner</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.first_name|lower }}.{{ my_base_info.last_name|lower }}</span>
                         </li>
                         <li>
                           <span class="title">langages :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">French, English</span>
+                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ my_base_info.hobby }}</span>
                         </li>
                       </ul>
                     </div>
@@ -540,7 +474,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-1.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-1.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Image Project</span>
                       </div>
@@ -550,7 +484,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-2.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-2.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Youtube Project</span>
                       </div>
@@ -560,7 +494,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-3.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-3.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Slider Project</span>
                       </div>
@@ -570,7 +504,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-4.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-4.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Local Video Project</span>
                       </div>
@@ -580,7 +514,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-5.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-5.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Image Project</span>
                       </div>
@@ -590,7 +524,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-6.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-6.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Image Project</span>
                       </div>
@@ -600,7 +534,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-7.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-7.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Image Project</span>
                       </div>
@@ -610,7 +544,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-8.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-8.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Image Project</span>
                       </div>
@@ -620,7 +554,7 @@
                   <!-- Portfolio Item Starts -->
                   <li>
                     <figure>
-                      <img src="img/projects/project-9.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-9.jpg' %}" alt="Portolio Image">
                       <div>
                         <span>Image Project</span>
                       </div>
@@ -662,7 +596,7 @@
                       </figcaption>
                       <!-- Project Details Ends -->
                       <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-1.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-1.jpg' %}" alt="Portolio Image">
                       <!-- Main Project Content Ends -->
                     </figure>
                   </li>
@@ -741,13 +675,13 @@
                         <!-- The slideshow -->
                         <div class="carousel-inner">
                           <div class="carousel-item active">
-                            <img src="img/projects/project-3.jpg" alt="slide 1">
+                            <img src="{% static 'img/projects/project-3.jpg' %}" alt="slide 1">
                           </div>
                           <div class="carousel-item">
-                            <img src="img/projects/project-2.jpg" alt="slide 2">
+                            <img src="{% static 'img/projects/project-2.jpg' %}" alt="slide 2">
                           </div>
                           <div class="carousel-item">
-                            <img src="img/projects/project-1.jpg" alt="slide 3">
+                            <img src="{% static 'img/projects/project-1.jpg' %}" alt="slide 3">
                           </div>
                         </div>
                       </div>
@@ -785,7 +719,7 @@
                       <!-- Project Details Ends -->
                       <!-- Main Project Content Starts -->
                       <video id="video" class="responsive-video" controls poster="img/projects/project-1.jpg">
-                        <source src="img/projects/video.mp4" type="video/mp4">
+                        <source src="{% static 'img/projects/video.mp4' %}" type="video/mp4">
                       </video>
                       <!-- Main Project Content Ends -->
                     </figure>
@@ -820,7 +754,7 @@
                       </figcaption>
                       <!-- Project Details Ends -->
                       <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-5.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-5.jpg' %}" alt="Portolio Image">
                       <!-- Main Project Content Ends -->
                     </figure>
                   </li>
@@ -854,7 +788,7 @@
                       </figcaption>
                       <!-- Project Details Ends -->
                       <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-6.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-6.jpg' %}" alt="Portolio Image">
                       <!-- Main Project Content Ends -->
                     </figure>
                   </li>
@@ -888,7 +822,7 @@
                       </figcaption>
                       <!-- Project Details Ends -->
                       <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-7.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-7.jpg' %}" alt="Portolio Image">
                       <!-- Main Project Content Ends -->
                     </figure>
                   </li>
@@ -922,7 +856,7 @@
                       </figcaption>
                       <!-- Project Details Ends -->
                       <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-8.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-8.jpg' %}" alt="Portolio Image">
                       <!-- Main Project Content Ends -->
                     </figure>
                   </li>
@@ -956,7 +890,7 @@
                       </figcaption>
                       <!-- Project Details Ends -->
                       <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-9.jpg" alt="Portolio Image">
+                      <img src="{% static 'img/projects/project-9.jpg' %}" alt="Portolio Image">
                       <!-- Main Project Content Ends -->
                     </figure>
                   </li>
@@ -965,13 +899,13 @@
                 <!-- Portfolio Navigation Starts -->
                 <nav>
                   <span class="icon nav-prev">
-                    <img src="img/projects/navigation/left-arrow.png" alt="previous">
+                    <img src="{% static 'img/projects/navigation/left-arrow.png' %}" alt="previous">
                   </span>
                   <span class="icon nav-next">
-                    <img src="img/projects/navigation/right-arrow.png" alt="next">
+                    <img src="{% static 'img/projects/navigation/right-arrow.png' %}" alt="next">
                   </span>
                   <span class="nav-close">
-                    <img src="img/projects/navigation/close-button.png" alt="close">
+                    <img src="{% static 'img/projects/navigation/close-button.png' %}" alt="close">
                   </span>
                 </nav>
                 <!-- Portfolio Navigation Ends -->
@@ -1084,7 +1018,7 @@
                   <article class="post-container">
                     <div class="post-thumb">
                       <a href="blog-post-dark.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-1.jpg" class="img-fluid" alt="Blog Post">
+                        <img src="{% static 'img/blog/blog-post-1.jpg' %}" class="img-fluid" alt="Blog Post">
                       </a>
                     </div>
                     <div class="post-content">
@@ -1105,7 +1039,7 @@
                   <article class="post-container">
                     <div class="post-thumb">
                       <a href="blog-post-dark.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-2.jpg" class="img-fluid" alt="">
+                        <img src="{% static 'img/blog/blog-post-2.jpg' %}" class="img-fluid" alt="">
                       </a>
                     </div>
                     <div class="post-content">
@@ -1126,7 +1060,7 @@
                   <article class="post-container">
                     <div class="post-thumb">
                       <a href="blog-post-dark.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-3.jpg" class="img-fluid" alt="">
+                        <img src="{% static 'img/blog/blog-post-3.jpg' %}" class="img-fluid" alt="">
                       </a>
                     </div>
                     <div class="post-content">
@@ -1147,7 +1081,7 @@
                   <article class="post-container">
                     <div class="post-thumb">
                       <a href="blog-post-dark.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-4.jpg" class="img-fluid" alt="">
+                        <img src="{% static 'img/blog/blog-post-4.jpg' %}" class="img-fluid" alt="">
                       </a>
                     </div>
                     <div class="post-content">
@@ -1168,7 +1102,7 @@
                   <article class="post-container">
                     <div class="post-thumb">
                       <a href="blog-post-dark.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-5.jpg" class="img-fluid" alt="">
+                        <img src="{% static 'img/blog/blog-post-5.jpg' %}" class="img-fluid" alt="">
                       </a>
                     </div>
                     <div class="post-content">
@@ -1189,7 +1123,7 @@
                   <article class="post-container">
                     <div class="post-thumb">
                       <a href="blog-post-dark.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-6.jpg" class="img-fluid" alt="">
+                        <img src="{% static 'img/blog/blog-post-6.jpg' %}" class="img-fluid" alt="">
                       </a>
                     </div>
                     <div class="post-content">
@@ -1234,18 +1168,20 @@
       <!-- Blog Ends -->
     </div>
     <!-- Main Content Ends -->
+    {% include 'include/footer.html' %}
+
     <!-- Template JS Files -->
-    <script src="js/jquery-3.7.1.min.js"></script>
-    <script src="js/styleswitcher.js"></script>
-    <script src="js/imagesloaded.pkgd.min.js"></script>
-    <script src="js/masonry.pkgd.min.js"></script>
-    <script src="js/classie.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/cbpGridGallery.js"></script>
-    <script src="js/jquery.hoverdir.js"></script>
-	<script src="js/bootstrap.js"></script>
-	<script src="js/popper.min.js"></script>
-    <script src="js/menu.js"></script>
-    <script src="js/custom.js"></script>
+    <script src="{% static 'js/jquery-3.7.1.min.js' %}"></script>
+    <script src="{% static 'js/styleswitcher.js' %}"></script>
+    <script src="{% static 'js/imagesloaded.pkgd.min.js' %}"></script>
+    <script src="{% static 'js/masonry.pkgd.min.js' %}"></script>
+    <script src="{% static 'js/classie.js' %}"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+    <script src="{% static 'js/cbpGridGallery.js' %}"></script>
+    <script src="{% static 'js/jquery.hoverdir.js' %}"></script>
+	<script src="{% static 'js/bootstrap.js' %}"></script>
+	<script src="{% static 'js/popper.min.js' %}"></script>
+    <script src="{% static 'js/menu.js' %}"></script>
+    <script src="{% static 'js/custom.js' %}"></script>
   </body>
 </html>
